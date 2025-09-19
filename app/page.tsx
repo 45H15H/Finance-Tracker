@@ -4,7 +4,6 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"
 import { AddExpenseForm } from "@/components/add-expense-form"
 import { ExpenseView } from "@/components/expense-view"
-import { GoogleSheetsSetup } from "@/components/google-sheets-setup"
 import { Heart, Plus, BarChart3 } from "lucide-react"
 
 export default function FinanceTracker() {
@@ -24,8 +23,6 @@ export default function FinanceTracker() {
             Keep track of our expenses together 💕
           </p>
         </div>
-
-        <GoogleSheetsSetup />
 
         {/* Main Content */}
         <Card className="shadow-lg border-2">

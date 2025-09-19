@@ -6,7 +6,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Label } from "@/components/ui/label"
-import { BarChart3, Calendar, Filter, DollarSign, Tag, RefreshCw, ExternalLink } from "lucide-react"
+import { BarChart3, Calendar, Filter, Tag, RefreshCw, ExternalLink } from "lucide-react"
 import { getExpenses } from "@/app/actions/expense-actions"
 import { useToast } from "@/hooks/use-toast"
 
@@ -24,11 +24,14 @@ const categories = [
   "Transportation",
   "Shopping",
   "Entertainment",
-  "Bills & Utilities",
+  "Rent",
+  "Groceries & Utilities",
   "Healthcare",
   "Travel",
   "Education",
   "Personal Care",
+  "Princess' Corner",
+  "Gifts",
   "Other",
 ]
 
@@ -215,10 +218,10 @@ export function ExpenseView() {
         <CardContent className="pt-6">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <DollarSign className="h-5 w-5 text-primary" />
+              <span className="h-5 w-5 text-lg font-bold text-primary">₹</span>
               <span className="text-lg font-medium">Total Expenses:</span>
             </div>
-            <span className="text-2xl font-bold text-primary">${totalAmount.toFixed(2)}</span>
+            <span className="text-2xl font-bold text-primary">₹{totalAmount.toFixed(2)}</span>
           </div>
           <p className="text-sm text-muted-foreground mt-2">
             Showing {filteredExpenses.length} expense{filteredExpenses.length !== 1 ? "s" : ""}
@@ -255,7 +258,7 @@ export function ExpenseView() {
                 <div className="flex items-start justify-between">
                   <div className="flex-1">
                     <div className="flex items-center gap-3 mb-2">
-                      <span className="text-2xl font-bold text-primary">${expense.amount.toFixed(2)}</span>
+                      <span className="text-2xl font-bold text-primary">₹{expense.amount.toFixed(2)}</span>
                       <Badge variant="secondary" className="text-sm">
                         {expense.category}
                       </Badge>

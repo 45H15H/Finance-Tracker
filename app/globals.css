@@ -4,75 +4,75 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Updated color scheme to warm, friendly palette for girlfriend's finance tracker */
-  --background: #fefce8; /* Light cream for the overall app background */
-  --foreground: #4b5563; /* Dark gray for primary text */
+  /* Updated color scheme to light blue and light pink theme */
+  --background: #f0f9ff; /* Light blue background */
+  --foreground: #1e293b; /* Dark slate for primary text */
   --card: #ffffff; /* White for cards */
-  --card-foreground: #4b5563; /* Dark gray for card text */
-  --popover: #ffffff; /* White for popovers to maintain clarity */
-  --popover-foreground: #4b5563; /* Dark gray for popover text */
-  --primary: #a16207; /* Yellow-700 for call-to-action buttons */
+  --card-foreground: #1e293b; /* Dark slate for card text */
+  --popover: #ffffff; /* White for popovers */
+  --popover-foreground: #1e293b; /* Dark slate for popover text */
+  --primary: #ec4899; /* Pink-500 for primary buttons */
   --primary-foreground: #ffffff; /* White text on primary buttons */
-  --secondary: #6366f1; /* Bright blue for secondary interactive elements */
+  --secondary: #0ea5e9; /* Sky-500 for secondary elements */
   --secondary-foreground: #ffffff; /* White text on secondary buttons */
-  --muted: #fefce8; /* Light cream for muted text */
-  --muted-foreground: #4b5563; /* Dark gray for muted text */
-  --accent: #6366f1; /* Bright blue for highlights and accents */
+  --muted: #f1f5f9; /* Light blue-gray for muted backgrounds */
+  --muted-foreground: #64748b; /* Slate-500 for muted text */
+  --accent: #0ea5e9; /* Sky-500 for highlights and accents */
   --accent-foreground: #ffffff; /* White text on accent elements */
-  --destructive: #f87171; /* Soft red for error messages */
+  --destructive: #ef4444; /* Red-500 for error messages */
   --destructive-foreground: #ffffff; /* White text on destructive elements */
-  --border: #e5e7eb; /* Light gray for borders */
+  --border: #e2e8f0; /* Light slate for borders */
   --input: #ffffff; /* White for input fields */
-  --ring: #a16207; /* Yellow-700 for focus rings */
-  --chart-1: #6366f1; /* Chart color 1 */
-  --chart-2: #fca5a5; /* Chart color 2 */
-  --chart-3: #fbbf24; /* Chart color 3 */
-  --chart-4: #a5f3fc; /* Chart color 4 */
-  --chart-5: #d1fae5; /* Chart color 5 */
+  --ring: #ec4899; /* Pink-500 for focus rings */
+  --chart-1: #ec4899; /* Pink for chart color 1 */
+  --chart-2: #0ea5e9; /* Blue for chart color 2 */
+  --chart-3: #f472b6; /* Light pink for chart color 3 */
+  --chart-4: #38bdf8; /* Light blue for chart color 4 */
+  --chart-5: #fce7f3; /* Very light pink for chart color 5 */
   --radius: 0.5rem; /* Rounded corners for a softer look */
-  --sidebar: #fefce8; /* Light cream for sidebar */
-  --sidebar-foreground: #4b5563; /* Dark gray for sidebar text */
-  --sidebar-primary: #a16207; /* Yellow-700 for primary sidebar elements */
+  --sidebar: #f0f9ff; /* Light blue for sidebar */
+  --sidebar-foreground: #1e293b; /* Dark slate for sidebar text */
+  --sidebar-primary: #ec4899; /* Pink for primary sidebar elements */
   --sidebar-primary-foreground: #ffffff; /* White text on primary sidebar elements */
-  --sidebar-accent: #6366f1; /* Bright blue for sidebar accents */
+  --sidebar-accent: #0ea5e9; /* Blue for sidebar accents */
   --sidebar-accent-foreground: #ffffff; /* White text on sidebar accents */
-  --sidebar-border: #e5e7eb; /* Light gray for sidebar borders */
-  --sidebar-ring: #a16207; /* Yellow-700 for sidebar focus rings */
+  --sidebar-border: #e2e8f0; /* Light slate for sidebar borders */
+  --sidebar-ring: #ec4899; /* Pink for sidebar focus rings */
 }
 
 .dark {
-  --background: #1f2937;
-  --foreground: #f9fafb;
-  --card: #374151;
-  --card-foreground: #f9fafb;
-  --popover: #374151;
-  --popover-foreground: #f9fafb;
-  --primary: #fbbf24;
-  --primary-foreground: #1f2937;
-  --secondary: #818cf8;
-  --secondary-foreground: #1f2937;
-  --muted: #4b5563;
-  --muted-foreground: #d1d5db;
-  --accent: #818cf8;
-  --accent-foreground: #1f2937;
-  --destructive: #f87171;
+  --background: #0f172a;
+  --foreground: #f8fafc;
+  --card: #1e293b;
+  --card-foreground: #f8fafc;
+  --popover: #1e293b;
+  --popover-foreground: #f8fafc;
+  --primary: #f472b6;
+  --primary-foreground: #0f172a;
+  --secondary: #38bdf8;
+  --secondary-foreground: #0f172a;
+  --muted: #334155;
+  --muted-foreground: #94a3b8;
+  --accent: #38bdf8;
+  --accent-foreground: #0f172a;
+  --destructive: #ef4444;
   --destructive-foreground: #ffffff;
-  --border: #4b5563;
-  --input: #374151;
-  --ring: #fbbf24;
-  --chart-1: #818cf8;
-  --chart-2: #fca5a5;
-  --chart-3: #fbbf24;
-  --chart-4: #a5f3fc;
-  --chart-5: #d1fae5;
-  --sidebar: #1f2937;
-  --sidebar-foreground: #f9fafb;
-  --sidebar-primary: #fbbf24;
-  --sidebar-primary-foreground: #1f2937;
-  --sidebar-accent: #818cf8;
-  --sidebar-accent-foreground: #1f2937;
-  --sidebar-border: #4b5563;
-  --sidebar-ring: #fbbf24;
+  --border: #334155;
+  --input: #1e293b;
+  --ring: #f472b6;
+  --chart-1: #f472b6;
+  --chart-2: #38bdf8;
+  --chart-3: #ec4899;
+  --chart-4: #0ea5e9;
+  --chart-5: #fce7f3;
+  --sidebar: #0f172a;
+  --sidebar-foreground: #f8fafc;
+  --sidebar-primary: #f472b6;
+  --sidebar-primary-foreground: #0f172a;
+  --sidebar-accent: #38bdf8;
+  --sidebar-accent-foreground: #0f172a;
+  --sidebar-border: #334155;
+  --sidebar-ring: #f472b6;
 }
 
 @theme inline {

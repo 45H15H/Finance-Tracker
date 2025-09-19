@@ -10,7 +10,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Textarea } from "@/components/ui/textarea"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { useToast } from "@/hooks/use-toast"
-import { Calendar, DollarSign, Tag, FileText, Upload } from "lucide-react"
+import { Calendar, Tag, FileText, Upload } from "lucide-react"
 import { addExpense } from "@/app/actions/expense-actions"
 
 const categories = [
@@ -18,11 +18,14 @@ const categories = [
   "Transportation",
   "Shopping",
   "Entertainment",
-  "Bills & Utilities",
+  "Rent",
+  "Groceries & Utilities",
   "Healthcare",
   "Travel",
   "Education",
   "Personal Care",
+  "Princess' Corner",
+  "Gifts",
   "Other",
 ]
 
@@ -59,7 +62,7 @@ export function AddExpenseForm() {
       if (result.success) {
         toast({
           title: "Expense Added! 🎉",
-          description: `Successfully added $${amount} for ${category} to Google Sheets`,
+          description: `Successfully added ₹${amount} for ${category} to Google Sheets`,
         })
 
         // Reset form
@@ -101,7 +104,7 @@ export function AddExpenseForm() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
             <div className="space-y-2">
               <Label htmlFor="amount" className="flex items-center gap-2 text-sm sm:text-base font-medium">
-                <DollarSign className="h-3 w-3 sm:h-4 sm:w-4" />
+                <span className="h-3 w-3 sm:h-4 sm:w-4 text-xs sm:text-sm font-bold">₹</span>
                 Amount *
               </Label>
               <Input
