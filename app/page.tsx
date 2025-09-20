@@ -20,7 +20,7 @@ export default function FinanceTracker() {
             <Heart className="h-6 w-6 sm:h-8 sm:w-8 text-primary fill-primary" />
           </div>
           <p className="text-muted-foreground text-base sm:text-lg text-pretty">
-            Keep track of our expenses together 💕
+            Keep track of your expenses 💕
           </p>
         </div>
 
