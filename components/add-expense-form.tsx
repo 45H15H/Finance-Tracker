@@ -174,7 +174,7 @@ export function AddExpenseForm() {
             className="w-full text-base sm:text-lg py-4 sm:py-6 font-semibold h-12 sm:h-auto"
             disabled={isLoading}
           >
-            {isLoading ? "Saving to Google Sheets..." : "Add Expense 💝"}
+            {isLoading ? "Saving to Google Sheets..." : "Add Expense"}
           </Button>
         </form>
       </CardContent>

@@ -100,6 +100,12 @@ export function ExpenseView() {
       })
     }
 
+    filtered = filtered.sort((a, b) => {
+      const dateA = new Date(a.date).getTime() || 0
+      const dateB = new Date(b.date).getTime() || 0
+      return dateB - dateA
+    })
+
     setFilteredExpenses(filtered)
   }, [expenses, selectedCategory, selectedMonth, selectedYear])
 
